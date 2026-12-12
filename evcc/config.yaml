@@ -1,10 +1,10 @@
 ---
-name: evcc
-version: 0.320.0
-slug: evcc
+name: evcc (cleanest with tariffs)
+version: 0.320.0-cleanest.1
+slug: evcc_cleanest
 description: smart charging | open source energy management
-url: https://github.com/evcc-io/evcc
-stage: stable
+url: https://github.com/RobertJansen1/evcc/tree/cleanest_with_tarifs
+stage: experimental
 
 boot: auto
 startup: application
@@ -54,7 +54,7 @@ ports_description:
   8899/udp: "Modbus UDP"
   9522/udp: "SMA Speedwire Multicast"
 
-image: evcc/evcc
+image: ghcr.io/robertjansen1/evcc-cleanest:0.320.0-cleanest.1
 
 options: 
   sqlite_file: /data/evcc.db
