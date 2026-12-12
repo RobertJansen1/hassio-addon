@@ -54,7 +54,7 @@ ports_description:
   8899/udp: "Modbus UDP"
   9522/udp: "SMA Speedwire Multicast"
 
-image: ghcr.io/robertjansen1/evcc-cleanest:0.320.0-cleanest.1
+image: ghcr.io/robertjansen1/evcc-cleanest
 
 options: 
   sqlite_file: /data/evcc.db
